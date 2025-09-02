@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Monstrinho",
+  "description": "Um aplicativo que usa IA para colocar uma nova camisa em um jogador de futebol.",
+  "requestFramePermissions": []
+}
